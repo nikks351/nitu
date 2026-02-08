@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Propose Day Tushar 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+      overflow: hidden;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 25px;
+      padding: 35px 30px;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+
+    .emoji {
+      font-size: 85px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .emoji:hover {
+      transform: scale(1.2);
+    }
+
+    h1 {
+      color: #ff2f68;
+      margin: 15px 0 10px;
+      font-size: 28px;
+    }
+
+    p {
+      color: #444;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .icons {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .icon {
+      font-size: 30px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .icon:hover {
+      transform: scale(1.3);
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 25px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #ff1e56;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .heart {
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="emoji" onclick="showMessage()">👩‍❤️‍💋‍👨</div>
+
+    <h1>Happy Propose Day, Tushar 💕</h1>
+
+    <p>
+      <br />
+      <strong>I love you, Tushar ❤️</strong>
+    </p>
+
+    <div class="icons">
+      <div class="icon" onclick="showMessage()">❤️</div>
+      <div class="icon" onclick="showMessage()">💌</div>
+      <div class="icon" onclick="showMessage()">🌹</div>
+    </div>
+
+    <div class="hidden-message" id="msg">
+      I LOVE YOU TUSHAR ❤️<br />
+      Happy Propose Day 💍💖<br />
+      — From Nikita <span class="heart">❤️</span>
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('msg').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
